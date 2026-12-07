@@ -1,14 +1,6 @@
 {
-  "imported": "2026-11-30",
+  "imported": "2026-12-07",
   "count": 7862,
   "errors": [],
-  "limitations": "Aggregated roster sources; executive offices not included; no accountability review implied.",
-  "publication_review": {
-    "date": "2026-12-04",
-    "repository_commit": "75a81d689807850a12dde06f1d97d6bd715d050b",
-    "evidence_commit": "392149ecbcc5d76dd39fb2dfd284109f3d667da1",
-    "evidence_sha256": "db83515094946f6634a6d6964586a6a7e7833a9f58d13bad6cb7404d64215f4b",
-    "published_evidence_records": 49,
-    "scope": "Published evidence inventory and completed contextual review. The count field measures directory profiles."
-  }
+  "limitations": "Aggregated roster sources; executive offices not included; no accountability review implied."
 }

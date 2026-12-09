@@ -1296,5 +1296,49 @@
         "url": "https://www.fec.gov/files/legal/murs/8332/8332_12.pdf"
       }
     ]
+  },
+  {
+    "id": "gooden-official-travel-and-campaign-expenses",
+    "official_id": "bioguide-G000589",
+    "title": "Lance Gooden — House Ethics review of travel and campaign expenses",
+    "category": "Campaign finance and official expenses",
+    "authority": "U.S. House Committee on Ethics",
+    "event_date": "2026-12-04",
+    "status": "Closed without a violation finding",
+    "outcome": "The Committee closed the matter on December 4, 2026 without a sanction. It advised Gooden to consult House Administration and House Finance about whether two reimbursements should be repaid.",
+    "summary": "The Office of Congressional Conduct referred questions about official reimbursements for flights, lodging and transportation, and whether Gooden’s campaign had properly reported expenses and used its funds for campaign purposes. House rules limit official travel reimbursements to ordinary and necessary expenses primarily related to official duties. House Rule XXIII, clause 6, and federal law prohibit personal use of campaign funds. Federal rules also require reporting and retaining records for qualifying expenditures. The House Ethics Committee found no evidence of unofficial travel spending and noted that the House administration had approved the expenses. It advised checking whether repayment was appropriate for a disclosed flight credit and a possible duplicate airfare reimbursement. It did not determine that repayment was required. Gooden supplied evidence supporting the campaign purpose of a Vail fundraiser held in February 2025, for which the campaign reported a hotel payment in November 2024. For a 2022 New Orleans trip outside the three-year federal records retention period, the Committee credited his testimony and said it had no supporting records from him. His campaign amended its October 2025 quarterly report twice to address credit-card itemization errors, and the Committee found no evidence of intentional misreporting. Gooden cooperated fully with the Committee after declining to participate in the earlier OCC review. His office tightened travel oversight and reduced spending. The Committee found insufficient evidence of violations and took no further action. The report does not establish whether he later made any repayment.",
+    "source": "https://ethics.house.gov/wp-content/uploads/2026/12/Committee-Report-Rep.-Gooden-12.4.26.pdf",
+    "verified_date": "2026-12-09",
+    "approval": "approved",
+    "additional_sources": [
+      {
+        "label": "House Ethics release and attachments",
+        "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lance-gooden-3/"
+      },
+      {
+        "label": "House Ethics report and attachments",
+        "url": "https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-lance-gooden/"
+      },
+      {
+        "label": "OCC referral and exhibits release",
+        "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lance-gooden-2/"
+      },
+      {
+        "label": "OCC report and findings, Review 26-6164",
+        "url": "https://ethics.house.gov/wp-content/uploads/2026/11/OCC-Report-and-Findings-Rep.-Gooden.pdf"
+      },
+      {
+        "label": "Gooden’s June response through counsel",
+        "url": "https://ethics.house.gov/wp-content/uploads/2026/11/Representative-Goodens-Response.pdf"
+      },
+      {
+        "label": "Gooden’s September response through counsel",
+        "url": "https://ethics.house.gov/wp-content/uploads/2026/12/Appendix-B.pdf"
+      },
+      {
+        "label": "Congressional biography",
+        "url": "https://bioguide.congress.gov/search/bio/G000589"
+      }
+    ]
   }
 ]

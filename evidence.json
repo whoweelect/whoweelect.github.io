@@ -1340,5 +1340,33 @@
         "url": "https://bioguide.congress.gov/search/bio/G000589"
       }
     ]
+  },
+  {
+    "id": "boebert-house-ethics-closure-2026",
+    "official_id": "bioguide-B000825",
+    "title": "Lauren Boebert — House Ethics inquiry closed",
+    "category": "Workplace conduct and use of resources",
+    "authority": "U.S. House Committee on Ethics",
+    "event_date": "2026-12-10",
+    "status": "Closed without a violation finding",
+    "outcome": "The Committee closed the matter after preliminary fact-finding found no evidence supporting the allegations. The statement reported no sanction.",
+    "summary": "In September 2026, the Committee learned of publicly reported allegations involving a personal relationship with congressional staff, possible misuse of official or campaign resources, and possible payments to discourage truthful submissions to the Committee. It opened an investigation under Committee Rule 18(a) and conducted preliminary fact-finding. The Committee obtained evidence from Boebert and several individuals identified in the allegations as victims. All unequivocally denied the allegations. The Committee reported finding no supporting evidence and closed the matter on December 10. The statement did not identify a substantive rule violation or make an affirmative determination about the underlying conduct.",
+    "source": "https://ethics.house.gov/wp-content/uploads/2026/12/Press-Release-Rep.-Boebert-12.10.26.pdf",
+    "verified_date": "2026-12-14",
+    "approval": "approved",
+    "additional_sources": [
+      {
+        "label": "House Ethics December 10 statement",
+        "url": "https://ethics.house.gov/press-releases/statement-of-the-chairman-and-ranking-member-of-the-committee-on-ethics-regarding-representative-lauren-boebert/"
+      },
+      {
+        "label": "House Clerk member profile",
+        "url": "https://clerk.house.gov/members/B000825"
+      },
+      {
+        "label": "House Ethics Committee rules, 119th Congress",
+        "url": "https://ethics.house.gov/wp-content/uploads/2025/03/Committee-Rules-for-the-119th-Congress.pdf"
+      }
+    ]
   }
 ]
